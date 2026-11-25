@@ -74,8 +74,7 @@ function FillGradientRectangle(gr, x, y, w, h, direction, colour1, colour2) {
 ```
 
 !!! note
-	See the final step there is to use `JSON.stringify` on the `brush` object. `JavaScript` objects
-	can not be passed directly to the component so it must be a `string`.
+	See the final step there is to use `JSON.stringify` on the `brush` object.
 
 The `Start` `x` and `y` values never change. The `End` positions change depending on the effect you want.
 
