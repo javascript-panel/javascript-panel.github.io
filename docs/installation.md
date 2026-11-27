@@ -1,7 +1,7 @@
 # Requirements & Installation
 
 ## Requirements
-[foobar2000](https://www.foobar2000.org/) `2.25` or later. `Windows 10` or later.
+[foobar2000](https://www.foobar2000.org/) `2.26.1` or later. `Windows 10` or later.
 
 ## Installation
 [https://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component](https://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component)
