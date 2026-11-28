@@ -86,7 +86,7 @@ Returns a [JsImage](../interfaces/JsImage.md) instance.
 ## `utils.CreateTextLayout(text, font_str[, text_alignment, paragraph_alignment, word_wrapping, trimming_granularity])`
 |Arguments|||
 |---|---|---|
-|text|`string`|
+|text|`string`|`text` may contain evaluated `$rgb` and `$font` code for styling text. See [here](../../guides/font-rgb.md).
 |font|`object`, `string`|See [fonts](../../guides/fonts.md).|
 |text_alignment|[DWRITE_TEXT_ALIGNMENT](../flags.md#dwrite_text_alignment)|Default `0`.|
 |paragraph_alignment|[DWRITE_PARAGRAPH_ALIGNMENT](../flags.md#dwrite_paragraph_alignment)|Default `0`.|

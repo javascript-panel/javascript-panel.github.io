@@ -239,7 +239,7 @@ No return value.
 ## `WriteText(text, font, colour, x, y, w, h[, text_alignment, paragraph_alignment, word_wrapping, trimming_granularity])`
 |Arguments|||
 |---|---|---|
-|text|`string`|
+|text|`string`|`text` may contain evaluated `$rgb` and `$font` code for styling text. See [here](../../guides/font-rgb.md).|
 |font|`object`|See [fonts](../../guides/fonts.md).|
 |colour|`number`|
 |x|`number`|

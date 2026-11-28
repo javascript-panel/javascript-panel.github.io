@@ -197,6 +197,7 @@ Returns a `string`.
 
 Use if you want access to playlist specific fields such as `%list_index%`, `%list_total%`, `%isplaying%` etc.
 Full details [here](https://wiki.hydrogenaud.io/index.php?title=Foobar2000:Title_Formatting_Reference#Playlist-only_fields).
+This method also supports an additional `%playlist_name%` field.
 
 ## `plman.GetGUID(playlistIndex)`
 |Arguments|||
