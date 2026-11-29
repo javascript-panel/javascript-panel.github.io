@@ -3,9 +3,8 @@ This component for [foobar2000](https://www.foobar2000.org) allows the creation 
 `JavaScript` rather than the `C++` required by the [foobar2000 SDK](https://www.foobar2000.org/SDK).
 
 It is based on `JScript Panel 3` and `Spider Monkey Panel`. While the scripting engine is
-`Spider Monkey`, nothing else from `Spider Monkey Panel` survives. It's basically
-`JScript Panel 3` with modern `JavaScript`. It's 64bit only and it has been updated
-to `Spider Monkey` `esr115.33`.
+`Spider Monkey` updated to `153.8.0esr`, nothing else from `Spider Monkey Panel` survives. It's basically
+`JScript Panel 3` with modern `JavaScript`.
 
 # Features
 Here are just some of the features provided by the component...
