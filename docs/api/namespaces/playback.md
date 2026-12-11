@@ -53,12 +53,13 @@ Returns a `string`. It will be empty if [foobar2000](https://www.foobar2000.org)
 Returns an array.
 
 ## `playback.GetDSPPresets()`
-Returns a `JSON` array in string form so you need to use `JSON.parse` on the result.
+Returns an array.
 
 !!! example
 	```js
-	const str = playback.GetDSPPresets();
-	console.log(str);
+	const arr = playback.GetDSPPresets();
+	console.log(arr.length); // number of presets
+	console.log(JSON.stringify(arr, null, 4));
 	```
 
 	``` markdown title="Example output"
@@ -75,9 +76,6 @@ Returns a `JSON` array in string form so you need to use `JSON.parse` on the res
 	```
 
 	```js
-	const arr = JSON.parse(str);
-	console.log(arr.length); // number of presets
-
 	for (let i = 0; i < arr.length; i++) {
 		if (arr[i].Active) {
 			// this is the active preset, do something with the Name??
@@ -112,12 +110,13 @@ or used with `playback.Order`.
 		```
 
 ## `playback.GetOutputDevices()`
-Returns a `JSON` array in string form so you need to use `JSON.parse` on the result.
+Returns an array.
 
 !!! example
 	```js
-	const str = playback.GetOutputDevices();
-	console.log(str);
+	const arr = playback.GetOutputDevices();
+	console.log(arr.length); // number of devices
+	console.log(JSON.stringify(arr, null, 4));
 	```
 
 	``` markdown title="Example output"
@@ -179,10 +178,6 @@ Returns a `JSON` array in string form so you need to use `JSON.parse` on the res
 	]
 	```
 
-	```js
-	const arr = JSON.parse(str);
-	console.log(arr.length); // number of devices
-	```
 
 As you can see, only one of the items in the array has `Active`
 set to `true` so that is the device you'd want to display the name of
@@ -195,16 +190,14 @@ device name or use [playback.SetOutputDevice](#playbacksetoutputdeviceoutputid-d
 !!! example
 	=== "RunMainMenuCommand"
 		```js
-		const str = playback.GetOutputDevices();
-		const arr = JSON.parse(str);
+		const arr = playback.GetOutputDevices();
 		// Assuming same list from above, switch output to "Primary Sound Driver [exclusive]".
 		fb.RunMainMenuCommand("Playback/Device/" + arr[5].Name);
 		```
 
 	=== "SetOutputDevice"
 		```js
-		const str = playback.GetOutputDevices();
-		const arr = JSON.parse(str);
+		const arr = playback.GetOutputDevices();
 		// Assuming same list from above, switch output to "Primary Sound Driver [exclusive]".
 		playback.SetOutputDevice(arr[5].OutputID, arr[5].DeviceID);
 		```
