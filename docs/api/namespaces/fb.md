@@ -106,7 +106,7 @@ Returns a [JsMetadbHandleList](../interfaces/JsMetadbHandleList.md) instance.
 Returns a [JsMainMenuManager](../interfaces/JsMainMenuManager.md) instance.
 
 ## `fb.EnumerateMainMenuCommands()`
-Returns a `JSON` array in string form so you need to use `JSON.parse` on the result.
+Returns an array.
 
 Every item of the array has the following properties:
 ```
@@ -122,7 +122,7 @@ Visible // boolean
 !!! example
 
 	```js
-	let menu_commands = JSON.parse(fb.EnumerateMainMenuCommands());
+	let menu_commands = fb.EnumerateMainMenuCommands();
 
 	// list all checked commands in the Console
 	menu_commands
