@@ -190,18 +190,18 @@ folder removed from the path of each handle list item.
 	```
 
 ## `GetOtherInfo()`
+Returns an object.
 
-This returns a `JSON` object in string form so you need to
-use `JSON.parse` on the result. It provides all the information
-viewable on the `Details` tab in the main `Properties` dialog. This
-can be technical/location info as well as database fields
+It provides all the information viewable on the `Details`
+tab in the main `Properties` dialog. This can be
+technical/location info as well as database fields
 from 3rd party components if present.
 
 ??? example
 	```js
 	const handle_list = plman.GetPlaylistItems(plman.ActivePlaylist);
-	const str = handle_list.GetOtherInfo();
-	console.log(str);
+	const obj = handle_list.GetOtherInfo();
+	console.log(JSON.stringify(obj, null, 4));
 	```
 
 	``` markdown title="Example output"
