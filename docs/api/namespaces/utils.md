@@ -323,28 +323,17 @@ the [on_http_request_done](../callbacks/component.md#on_http_request_donetask_id
 
 See [Web Requests](../../guides/web-requests.md) for examples.
 
-## `utils.InputBox(prompt, title[, default_value, error_on_cancel])`
+## `utils.InputBox(prompt, title[, default_value)`
 |Arguments|||
 |---|---|---|
 |prompt|`string`|
 |title|`string`|
 |default_value|`string`|Defaults to an empty string if omitted.|
-|error_on_cancel|`boolean`|Default `false`. If set to `true`, you must use try/catch to prevent script errors.|
 
 Returns a `string`.
 
-With `error_on_cancel` not set (or set to `false`), cancelling the dialog will return `default_value`.
-
-!!! example
-	```js
-	const username = utils.InputBox("Enter your username", "JavaScript Panel", "");
-	```
-
-Using the above example, you can't tell if `OK` or `Cancel` was
-pressed if the return value is the same as `default_value`.
-
-If you need to know, set `error_on_cancel` to `true` which throws
-a script error when `Cancel` is pressed.
+!!! note
+	This always throws an error if cancelled so you must use `try/catch`.
 
 !!! example
 	```js
