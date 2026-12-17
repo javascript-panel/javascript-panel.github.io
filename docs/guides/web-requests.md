@@ -99,14 +99,8 @@ success and I'm sure everyone is familiar with `404` for page not found.
 If `success` is `false`, the `status` should always be `0` and the `response_text` should
 describe the error.
 
-Lastly, the `response headers` can be inspected but only when `success` is `true`.
-
-```js
-if (success) {
-	var obj = JSON.parse(response_headers);
-	// do something
-}
-```
+Lastly, the `response headers` can be inspected but only when `success` is `true`. It
+will be an empty object on failure.
 
 ## Examples
 

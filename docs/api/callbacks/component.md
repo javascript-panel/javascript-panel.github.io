@@ -25,7 +25,7 @@ Called when thread created by [JsMetadbHandle GetAlbumArtAsync](../interfaces/Js
 |success|`boolean`|If `true`, it doesn't necessarily mean `HTTP` status `200` but it indicates the request was completed succesfully so the `response text` is from the server.|
 |response_text|`string`|
 |status|`number`|Will be `0` if the server was unreachable otherwise it should be the `HTTP` status code.|
-|response_headers|`string`|This is a stringified `JSON` object so you need to use `JSON.parse` to access it. It's only valid if `success` was `true`.|
+|response_headers|`object`|
 
 Called when thread created by [utils.HTTPRequestAsync](../namespaces/utils.md#utilshttprequestasynctype-url-user_agent_or_headers-body) is done.
 
